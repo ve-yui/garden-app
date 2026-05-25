@@ -5,7 +5,7 @@ plant_type = "flower"  # TODO: Replace with input() to allow user interaction.
 # Variable to hold gardening advice
 advice = ""
 
-# Determine advice based on the season
+# This section determines advise based on the current season
 if season == "summer":
     advice += "Water your plants regularly and provide some shade.\n"
 elif season == "winter":
@@ -21,7 +21,7 @@ elif plant_type == "vegetable":
 else:
     advice += "No advice for this type of plant."
 
-# Print the generated advice
+# Print the final gardening advice
 print(advice)
 
 # TODO: Examples of possible features to add:
